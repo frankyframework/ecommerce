@@ -1,66 +1,62 @@
 {
-    "schema" :
-    {
-        "attributes":[
+    "schema": {
+        "attributes": [
             {
-                "name":"id",
-                "type":"int",
-                "length":11,
-                "null":0,
-                "auto_increment":1
+                "name": "id",
+                "type": "int",
+                "length": 11,
+                "null": 0,
+                "auto_increment": 1
             },
             {
-                "name":"order_id",
-                "type":"int",
-                "length":11,
-                "null":1
+                "name": "order_id",
+                "type": "int",
+                "length": 11,
+                "null": 1
             },
             {
-                "name":"payment_method",
-                "type":"varchar",
-                "length":255,
-                "null":0
+                "name": "payment_method",
+                "type": "varchar",
+                "length": 255,
+                "null": 0
             },
             {
-                "name":"amount",
-                "type":"varchar",
-                "length":255,
-                "null":1
+                "name": "amount",
+                "type": "varchar",
+                "length": 255,
+                "null": 1
             },
             {
-                "name":"extra_data",
-                "type":"text",
-                "null":1
+                "name": "extra_data",
+                "type": "text",
+                "null": 1
             },
             {
-                "name":"is_canceled",
-                "type":"int",
-                "null":0,
-                "default":0
+                "name": "is_canceled",
+                "type": "int",
+                "null": 0,
+                "default": 0
             },
             {
-                "name":"cancel_data",
-                "type":"text",
-                "null":1
+                "name": "cancel_data",
+                "type": "text",
+                "null": 1
             },
             {
-                "name":"created_at",
-                "type":"datetime",
-                "null":0
-                
+                "name": "created_at",
+                "type": "datetime",
+                "null": 0
             },
             {
-                "name":"update_at",
-                "type":"datetime",
-                "null":1
+                "name": "update_at",
+                "type": "datetime",
+                "null": 1
             }
-
         ],
-        "config":{
-            "primary":"id",
-            "engine":"MyISAM"
+        "config": {
+            "primary": "id",
+            "engine": "MyISAM"
         }
-    }
-    ,
-    "data":[]
+    },
+    "data": []
 }

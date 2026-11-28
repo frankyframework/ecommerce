@@ -23,7 +23,7 @@ define("DETALLE_PRODUCTOS_ECOMMERCE", getCoreConfig('ecommerce/product/url-detal
 
 
 
-$MyMetatag->setJs("/modulos/ecommerce/web/js/ecommerce.js");
-$MyMetatag->setJs("/modulos/ecommerce/web/js/ajax.ecommerce.js");
-$MyMetatag->setCss("/modulos/ecommerce/web/css/cart.css");
+$MyMetatag->setJs("/static/".getCoreConfig('base/debug/cacheversion')."/ecommerce/web/js/ecommerce.js");
+$MyMetatag->setJs("/static/".getCoreConfig('base/debug/cacheversion')."/ecommerce/web/js/ajax.ecommerce.js");
+$MyMetatag->setCss("/static/".getCoreConfig('base/debug/cacheversion')."/ecommerce/web/css/cart.css");
 ?>

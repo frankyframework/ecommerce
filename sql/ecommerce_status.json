@@ -1,104 +1,66 @@
 {
-    "schema" :
-    {
-        "attributes":[
+    "schema": {
+        "attributes": [
             {
-                "name":"id",
-                "type":"int",
-                "length":11,
-                "null":0,
-                "auto_increment":1
+                "name": "id",
+                "type": "int",
+                "length": 11,
+                "null": 0,
+                "auto_increment": 1
             },
             {
-                "name":"store_id",
-                "type":"int",
-                "length":11,
-                "null":0
+                "name": "store_id",
+                "type": "int",
+                "length": 11,
+                "null": 0
             },
             {
-                "name":"status",
-                "type":"varchar",
-                "length":255,
-                "null":0
+                "name": "status",
+                "type": "varchar",
+                "length": 255,
+                "null": 0
             },
             {
-                "name":"state",
-                "type":"varchar",
-                "length":255,
-                "null":1
+                "name": "state",
+                "type": "varchar",
+                "length": 255,
+                "null": 1
             },
             {
-                "name":"after",
-                "type":"varchar",
-                "length":255,
-                "null":1,
+                "name": "after",
+                "type": "varchar",
+                "length": 255,
+                "null": 1,
                 "default": ""
             },
             {
-                "name":"label",
-                "type":"varchar",
-                "length":255,
-                "null":1
+                "name": "label",
+                "type": "varchar",
+                "length": 255,
+                "null": 1
             },
             {
-                "name":"created_at",
-                "type":"datetime",
-                "null":0
-                
+                "name": "created_at",
+                "type": "datetime",
+                "null": 0
             },
             {
-                "name":"update_at",
-                "type":"datetime",
-                "null":1
-                
+                "name": "update_at",
+                "type": "datetime",
+                "null": 1
             },
             {
-                "name":"active",
-                "type":"int",
-                "length":1,
-                "null":0,
-                "default" : 1
+                "name": "active",
+                "type": "int",
+                "length": 1,
+                "null": 0,
+                "default": 1
             }
-
         ],
-        "config":{
-            "primary":"id",
-            "engine":"MyISAM"
+        "config": {
+            "primary": "id",
+            "engine": "MyISAM"
         }
-    }
-    ,
-    "data":[
-        {
-            "store_id" : 1,
-            "status" : "pending",
-            "state": "new",
-            "after" : "",
-            "label" : "Pendiente",
-            "created_at" : "2026-01-01 00:00:00"
-        },
-        {
-            "store_id" : 1,
-            "status" : "processing",
-            "state": "processing",
-            "after" : "new_pending",
-            "label" : "Procesando",
-            "created_at" : "2026-01-01 00:00:00"
-        },
-        {
-            "store_id" : 1,
-            "status" : "canceled",
-            "state": "canceled",
-            "after" : "",
-            "label" : "Cancelado",
-            "created_at" : "2026-01-01 00:00:00"
-        },
-        {
-            "store_id" : 1,
-            "status" : "complete",
-            "state": "complete",
-            "after" : "processing_processing",
-            "label" : "Completado",
-            "created_at" : "2026-01-01 00:00:00"
-        }
-    ]
+    },
+    "data": []
 }
